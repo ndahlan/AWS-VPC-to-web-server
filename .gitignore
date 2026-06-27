@@ -1,0 +1,19 @@
+# Ignore the generated secure SSH private key file
+*.pem
+rivcrest01-terraform-key.pem
+
+# Ignore Terraform state files (these contain your live IP addresses and metadata)
+*.tfstate
+*.tfstate.*
+.terraform.tfstate*
+
+# Ignore Terraform's local plugin and cache directory
+.terraform/
+.terraform.lock.hcl
+
+# Ignore plan files and variable override files
+*.tfvars
+*.tfvars.json
+*.tfplan
+
+instancePublicIP.txt
